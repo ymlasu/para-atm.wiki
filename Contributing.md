@@ -2,7 +2,7 @@ This document outlines guidelines for contributing to para-atm.
 
 ## Workflow
 
-The general workflow for contributing to para-atm involves first creating a fork of the repository, downloading (cloning) a local copy of the fork, creating a branch, pushing change the fork, and then finally submitting a pull request for the changes to be integrated back into the original repository.
+The general workflow for contributing to para-atm involves first creating a fork of the repository, downloading (cloning) a local copy of the fork, creating a branch, pushing changes to the fork, and then finally submitting a pull request for the changes to be integrated back into the original repository.
 
 The steps are as follows:
 1. Create an account on GitHub.
