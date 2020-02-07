@@ -38,7 +38,7 @@ Generally speaking, code should follow the [PEP 8 style guide](https://www.pytho
 
 Any public functions should be documented using a [docstring](https://www.python.org/dev/peps/pep-0257/).  Function arguments should be documented using [numpy](https://numpydoc.readthedocs.io/en/latest/format.html) or [google](https://sphinxcontrib-napoleon.readthedocs.io/en/latest/example_google.html) format.  This will facilitate automated generation of package documentation.
 
-## General Recommendations
+## General recommendations
 
 Functions that are integrated into para-atm are fundamentally different from functions that one may write as part of their own internal projects or analysis.  The difference is that functions included in para-atm should be usable and understandable by users other than the developer of the function.
 
