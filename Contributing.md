@@ -25,7 +25,7 @@ Any new functions that are added to para-atm should be accompanied by a correspo
 - Try to make the sample data file as simple and small as possible.  Do not submit large (megabyte or gigabyte sized) data files for test cases.
 - Make sure that any sample data does not include sensitive information or data that cannot be publicly released.
 - Store the sample data file under the `sample_data` directory
-- Follow the existing examples in `test_para_atm.py` for reading from sample data files.
+- Follow the existing examples in [`test_para_atm.py`](https://github.com/ymlasu/para-atm/blob/master/paraatm/tests/test_para_atm.py) for reading from sample data files.
 
 ## Style
 
