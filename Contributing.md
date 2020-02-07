@@ -24,7 +24,7 @@ Test cases for para-atm are implemented using the [unittest](https://docs.python
 Any new functions that are added to para-atm should be accompanied by a corresponding test case.  The test case may be very simple and should at a minimum verify that the functionality does run and produce expected results.  The following should be considered if the test requires reading data from a file:
 - Try to make the sample data file as simple and small as possible.  Do not submit large (megabyte or gigabyte sized) data files for test cases.
 - Make sure that any sample data does not include sensitive information or data that cannot be publicly released.
-- Store the sample data file under the `sample_data` directory
+- Store the sample data file under the [`sample_data`](https://github.com/ymlasu/para-atm/tree/master/paraatm/sample_data) directory
 - Follow the existing examples in [`test_para_atm.py`](https://github.com/ymlasu/para-atm/blob/master/paraatm/tests/test_para_atm.py) for reading from sample data files.
 
 ## Style
