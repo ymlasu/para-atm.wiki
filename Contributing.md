@@ -1,13 +1,13 @@
 This document outlines guidelines for contributing to para-atm.
 
-## Workflow
+## Forking Workflow
 
-The general workflow for contributing to para-atm involves first creating a fork of the repository, downloading (cloning) a local copy of the fork, creating a branch, pushing changes to the fork, and then finally submitting a pull request for the changes to be integrated back into the original repository.
+The general workflow for contributing to para-atm involves first creating a fork of the repository on Github, downloading (cloning) a local copy of the fork, creating a branch, pushing changes to the fork on Github, and then finally submitting a pull request for the changes to be integrated back into the original repository.
 
 The steps are as follows:
 1. Create an account on GitHub.
 2. Create a fork of this repository (as simple as clicking the "Fork" button).
-3. Clone (download) your fork so that you can work on it.
+3. Clone (download) your fork so that you can work on it on your local machine.
 4. *Recommended*: Prior to starting work on a new feature, open an [Issue](https://github.com/ymlasu/para-atm/issues) that outlines a plan for the feature.  Describe the intended use case for the new feature.  Outline a specific plan for the inputs and outputs of any public functions that the feature will provide.  Note what types of data files, if any, the feature is intended to be used with.  Opening the issue prior to implementing the feature will allow for discussion and feedback from the team, and may save time by determining the best interface for the function prior to implementation, as opposed to changing the code later at the pull request stage.
 5. *Recommended*: Create a feature branch for your work, instead of doing work on the `master` branch.  This makes it possible to work on multiple features at once, and having your work on a branch also makes the pull request process easier.
 6. Once the work is ready, open a pull request for it to be integrated back into the main repository.
