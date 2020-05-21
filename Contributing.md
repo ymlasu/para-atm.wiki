@@ -17,6 +17,35 @@ The following links provide more detail on these steps:
 - [GitHub Guides: Forking Projects](https://guides.github.com/activities/forking/): Short and simple guide for forking projects on GitHub
 - [GitHub-Forking gist](https://gist.github.com/Chaser324/ce0505fbed06b947d962): Simple guide for the forking workflow that includes necessary `git` commands.
 
+## Organization of the code
+
+To begin with, familiarize yourself with the following information on Python packages and modules, particularly Section 6.4: https://docs.python.org/3/tutorial/modules.html.
+
+All new source files should be created under a subdirectory (sub-package) of `paraatm`.  If you are adding functionality that fits within one of the existing categories such as safety analysis (`safety`) or input/output (`io`), then you can simply create a new module under the appropriate existing directory.
+
+Otherwise, if you are creating a new feature that does not fall into one of the existing categories, you will need to create a new subdirectory.  Suppose that you are creating a new feature called `foo`, for which the API is just one function named `foo`.  You could create a subdirectory named `foo` along with a module file named `foo.py`, producing the following directory structure `paraatm/foo/foo.py`.  However, this becomes confusing because (a) the sub-package, module, and function all have the same name, and (b) a complicated import statement is required when using your feature:
+```python
+from paraatm.foo.foo import foo
+```
+
+Instead, a better way to organize the code for this new feature would be to create a private module `_foo.py` and to import the public function `foo` using the sub-package's `__init__.py` file.  The directory structure looks like:
+```
+paraatm/foo/_foo.py
+paraatm/foo/__init__.py
+```
+Inside `_foo.py`, define your public function named `foo`.  Inside `__init__.py`, import your function:
+```python
+from ._foo import foo
+```
+Now, the `foo` function is available directly from `foo` package.  The user does not need to know about the `_foo.py` module.  Your function can be imported using:
+```python
+from paraatm.foo import foo
+```
+
+When does it make sense to use a private module and do imports within `__init__.py` as opposed to having a public module within the sub-package?  It depends on the level of organization needed for the sub-package.  If the sub-package should directly provide access to functions and/or classes, then use the private module approach.  If further organization is needed within the sub-package, then public modules can be used.  Both examples exist in `para-atm`.  The [io](https://github.com/ymlasu/para-atm/tree/master/paraatm/io) sub-package uses several different public modules to organize its functionality.  On the other hand, the [plotting](https://github.com/ymlasu/para-atm/tree/master/paraatm/plotting) sub-package does not require this extra level of organization, so it uses a private module and imports the public functions in [`__init__.py`](https://github.com/ymlasu/para-atm/tree/master/paraatm/plotting/__init__.py).
+
+Lastly, follow Python conventions for using lower-case only for directory (sub-package) and file (module) names.  Additional information is given in the [Style](#style) section.
+
 ## Test cases
 
 Test cases for para-atm are implemented using the [unittest](https://docs.python.org/3/library/unittest.html) module.  The tests can be found under the `tests` directory.  Test cases can be run using `python -m unittest` from the base project directory.
