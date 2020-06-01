@@ -1,5 +1,7 @@
 This document outlines guidelines for contributing to para-atm.
 
+If you are new to git, it is recommended that you read Chapters 1-3 of the [Git Book](https://git-scm.com/book/en/v2).
+
 ## Forking Workflow
 
 The general workflow for contributing to para-atm involves first creating a fork of the repository on Github, downloading (cloning) a local copy of the fork, creating a branch, pushing changes to the fork on Github, and then finally submitting a pull request for the changes to be integrated back into the original repository.
